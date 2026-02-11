@@ -1,0 +1,15 @@
+package com.example.dynamicPdf;
+
+import org.springframework.boot.SpringApplication;
+import org.springframework.boot.autoconfigure.SpringBootApplication;
+import org.springframework.context.annotation.ComponentScan;
+
+@SpringBootApplication
+@ComponentScan(basePackages = "com.example.dynamicPdf")
+public class DynamicPdfApplication {
+
+	public static void main(String[] args) {
+		SpringApplication.run(DynamicPdfApplication.class, args);
+	}
+
+}
